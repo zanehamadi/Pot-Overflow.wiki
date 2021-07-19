@@ -70,5 +70,5 @@
 - As a logged in user, I want to sort comments by categories
     - So I can find specific questions easier
 
--As a logged in user, I want to add categories to my questions
+- As a logged in user, I want to add categories to my questions
     - So I can have my questions answered swiftly by people who search for said category. 
