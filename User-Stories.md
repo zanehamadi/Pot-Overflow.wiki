@@ -52,7 +52,7 @@
         - So I can potentially answer questions.
 
 ## Updating Questions
-= As a logged in user, I want to mark my questions as answered
+- As a logged in user, I want to mark my questions as answered
     - So other users know that my question has been answered.
 
 ## Delete Questions
