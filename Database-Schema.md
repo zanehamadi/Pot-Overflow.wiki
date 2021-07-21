@@ -10,8 +10,6 @@
 | created_at|datetime|not null|
 |updated_at	|datetime|not null|
 
-> index on **email, unique: true**
-
 
 
 ## **questions**
@@ -54,9 +52,6 @@
 
 > **answerId** refences **answers** table
 
-> Unique index on **[userId, questionId]**
-
-> Unique index on **[userId, answerId]**
 
 ## **Downvotes**
 | column name| data type|details|
@@ -71,10 +66,6 @@
 > **questionId** references **questions** table
 
 > **answerId** refences **answers** table
-
-> Unique index on **[userId, questionId]**
-
-> Unique index on **[userId, answerId]**
 
 
 
