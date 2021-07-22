@@ -18,6 +18,11 @@
     - DELETE /api/question/:id/downvotes
     - DELETE /api/answers/:id/downvotes
 
+## Questions
+
+- A logged in user can ask questions and view new questions without refreshing the page
+    - GET /api/questions
+    - POST /api/questions
 
 ## Answers
 
