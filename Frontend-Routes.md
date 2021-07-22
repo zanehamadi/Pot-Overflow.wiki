@@ -15,8 +15,9 @@
 ## /
 * GET /
 * landing page with info about pot overflow
-* has nav bar with sign up, login, log out (if already logged in)
+* has nav bar with sign up, login, log out (if already logged in), demo log in, team contact info
 * has a dropdown with links to get to questions
+* option to bring users to / on all other pages
 
 ## /questions
 * GET /questions display n most recent questions
