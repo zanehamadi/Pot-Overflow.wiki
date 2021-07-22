@@ -23,3 +23,4 @@
 
 - A logged in user can view new answers without refreshing the page
     - POST /api/answers
+    - GET /api/answers
