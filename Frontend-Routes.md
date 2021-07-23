@@ -25,14 +25,6 @@
 
 ## /questions/:id(\\d+)
 * GET /questions/:id(\\d+) -> return the question + all of its answers
-* POST /questions/:id(\\d+)/upvote
-* DELETE /questions/:id(\\d+)/upvote
-* POST /questions/:id(\\d+)/downvote
-* DELETE /questions/:id(\\d+)/downvote
-* POST /answers/:id(\\d+)/upvote
-* DELETE /answers/:id(\\d+)/upvote
-* POST /answers/:id(\\d+)/downvote
-* DELETE /answers/:id(\\d+)/downvote
 
 ## /questions/ask
 * GET /questions/ask display a form to ask a question
