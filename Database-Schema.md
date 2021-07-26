@@ -1,6 +1,6 @@
 
 
-## **users**
+## **Users**
 | column name| data type|details|
 |------------|----------|--------|
 | id| integer | not null, primary key|
@@ -12,7 +12,7 @@
 
 
 
-## **questions**
+## **Questions**
 | column name| data type|details|
 |------------|----------|--------|
 |id| integer| not null, primary key|
@@ -24,7 +24,7 @@
 
 > **userId** references **users**
 
-## **answers**
+## **Answers**
 | column name| data type|details|
 |------------|----------|--------|
 |id|integer|not null, primary key|
