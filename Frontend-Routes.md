@@ -5,8 +5,8 @@
 * POST /login -> redirect to /questions
 
 ## /signup
-* GET /signup
-* POST /signup -> redirect to /questions
+* GET /register
+* POST /register -> redirect to /questions
 
 ## /account/:id
 * GET /account/:id -> user can see their own username and questions; user can navigate to questions
