@@ -8,7 +8,7 @@
 * GET /register
 * POST /register -> redirect to /questions
 
-## /account/:id
+## /accounts/:id
 * GET /account/:id -> user can see their own username and questions; user can navigate to questions
 * DELETE /account/:id -> user deletes their account from the database -> redirect to /
 
