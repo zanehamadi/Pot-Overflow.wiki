@@ -9,8 +9,8 @@
 * POST /register -> redirect to /questions
 
 ## /accounts/:id
-* GET /account/:id -> user can see their own username and questions; user can navigate to questions
-* DELETE /account/:id -> user deletes their account from the database -> redirect to /
+* GET /accounts/:id -> user can see their own username and questions; user can navigate to questions
+* DELETE /accounts/:id -> user deletes their account from the database -> redirect to /
 
 ## /
 * GET /
